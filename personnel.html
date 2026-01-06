@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personnel - IMPACT LEAP INT’L LTD</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        /* Personnel Specific Styling */
+        .personnel-hero {
+            background-color: var(--color-bg-light); 
+            padding: 60px 0; 
+            text-align: center;
+        }
+        .team-section {
+            padding: 60px 0;
+        }
+        .team-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 40px;
+            margin-top: 40px;
+        }
+        .team-card {
+            background-color: white;
+            padding: 30px;
+            border: 1px solid #E0E0E0;
+            border-left: 5px solid var(--color-primary);
+            border-radius: 8px;
+            box-shadow: 0 5px 15px rgba(0, 71, 171, 0.05);
+        }
+        .team-card h3 {
+            color: var(--color-secondary);
+            font-size: 1.5em;
+            margin-bottom: 5px;
+        }
+        .team-card p.role {
+            font-style: italic;
+            color: var(--color-primary);
+            margin-bottom: 15px;
+        }
+        .training-list li {
+            margin-bottom: 8px;
+            list-style: none;
+            padding-left: 20px;
+            position: relative;
+        }
+        .training-list li::before {
+            content: '✓'; 
+            position: absolute;
+            left: 0;
+            color: var(--color-primary);
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <div class="container nav-inner">
+            <a class="logo" href="index.html">
+                <img src="logo.png.jpg" alt="IMPACT LEAP INT’L LTD Logo">
+                <span class="brand"><strong>IMPACT LEAP</strong><small>INT’L LTD</small></span>
+            </a>
+            <button class="nav-toggle" aria-expanded="false" aria-controls="primary-navigation">
+                <span class="sr-only">Menu</span>
+                <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 7h16M4 12h16M4 17h16" stroke="#0f1724" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg>
+            </button>
+            <ul id="primary-navigation" class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="Services.html">Services</a></li>
+                <li><a href="capabilities.html">Capabilities</a></li>
+                <li><a href="personnel.html">Personnel</a></li>
+                <li><a href="contact.html" class="btn-primary">Contact Us</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <section class="personnel-hero fade-in">
+        <div class="container">
+            <h1 style="color: var(--color-primary); font-size: 3em;">Our Strength Lies in Our People</h1>
+            <p style="font-size: 1.1em; margin-top: 10px;">A skilled, veteran, and dedicated workforce driving optimal performance and client success.</p>
+        </div>
+    </section>
+
+    <section class="team-section" style="border-bottom: 1px solid var(--color-bg-light);">
+        <div class="container">
+            <h2>Experienced Leadership</h2>
+            <p style="text-align: center; max-width: 800px; margin: 0 auto 40px;">Our management team is the cornerstone of our operations, providing strategic guidance and practical expertise drawn from **over a decade of veteran experience** in our core sectors.</p>
+            
+            <div class="team-grid">
+                <div class="team-card">
+                    <h3>Veteran Logistics Director</h3>
+                    <p class="role">Supply Chain & Operations Lead</p>
+                    <p>Bringing extensive experience in commercial transportation and complex supply chain management, ensuring the efficient movement and distribution of all client goods.</p>
+                </div>
+                
+                <div class="team-card">
+                    <h3>Executive Project Manager</h3>
+                    <p class="role">Construction & General Contracting Oversight</p>
+                    <p>A specialist in end-to-end project execution, focused on rigorous quality management and ensuring all contract specifications are met on time and within budget.</p>
+                </div>
+
+                <div class="team-card">
+                    <h3>Strategic Investment Officer</h3>
+                    <p class="role">Finance & Consultancy Services</p>
+                    <p>Leads our consultancy division, providing expert pre-investment studies and financial guidance to help clients make strategic business decisions for sustained growth.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="team-section" style="background-color: var(--color-bg-light);">
+        <div class="container">
+            <h2>Commitment to Training & Proficiency</h2>
+            <div style="display: flex; gap: 40px; align-items: center;">
+                <div style="flex: 2;">
+                    <p>Our entire workforce is **well-trained** and regularly undergoes comprehensive development programs to ensure they are at the forefront of industry standards.</p>
+                    <p style="margin-top: 15px;">We believe investing in our people directly translates to higher service quality and operational excellence for our customers. This proficiency is underpinned by continuous training in:</p>
+                    <ul class="training-list" style="margin-top: 20px;">
+                        <li>Quality Management Systems (QMS) adherence.</li>
+                        <li>Occupational Safety and Accident Prevention Protocols.</li>
+                        <li>Logistics, Supply Chain Efficiency, and IT integration.</li>
+                        <li>Effective Client Communication and Project Management.</li>
+                    </ul>
+                </div>
+                <div style="flex: 1; text-align: center;">
+                     <h3 style="color: var(--color-primary); font-size: 3em; line-height: 1;">10+</h3>
+                     <p style="font-weight: 600; color: var(--color-text);">Years of combined management expertise.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    </footer>
+
+    <script src="assets/nav.js"></script>
+</body>
+</html>
+        </div>
+    </footer>
+
+</body>
+</html>
+

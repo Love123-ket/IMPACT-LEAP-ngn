@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="60" viewBox="0 0 240 60" role="img" aria-label="IMPACT LEAP INT'L LTD logo (backup)">
+  <defs>
+    <linearGradient id="g" x1="0" x2="1">
+      <stop offset="0%" stop-color="#003B82"/>
+      <stop offset="100%" stop-color="#0066CC"/>
+    </linearGradient>
+  </defs>
+  <rect width="240" height="60" rx="6" fill="none"/>
+  <g transform="translate(10,8)">
+    <rect width="44" height="44" rx="8" fill="url(#g)" />
+    <g transform="translate(8,8)">
+      <polygon points="0,20 12,0 24,20" fill="#FF8C00" />
+    </g>
+  </g>
+  <text x="70" y="38" font-family="Poppins, Arial, sans-serif" font-size="18" font-weight="700" fill="#0f1724">IMPACT LEAP</text>
+  <text x="70" y="52" font-family="Roboto, Arial, sans-serif" font-size="10" fill="#475569">INT’L LTD</text>
+</svg>
